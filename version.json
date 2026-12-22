@@ -1,4 +1,4 @@
 {
-  "montre":    { "code": 6, "name": "1.6", "apk": "DetecteurChute-Montre.apk" },
-  "telephone": { "code": 6, "name": "1.6", "apk": "Installeur-Telephone.apk" }
+  "montre":    { "code": 7, "name": "1.7", "apk": "DetecteurChute-Montre.apk" },
+  "telephone": { "code": 7, "name": "1.7", "apk": "Installeur-Telephone.apk" }
 }
