@@ -1,0 +1,4 @@
+{
+  "montre":    { "code": 5, "name": "1.5", "apk": "DetecteurChute-Montre.apk" },
+  "telephone": { "code": 5, "name": "1.5", "apk": "Installeur-Telephone.apk" }
+}
